@@ -8,7 +8,7 @@
 import SwiftUI
 
 class EmojiMemoryGame: ObservableObject{
-    private static let emojis = ["👻","🎃","🕷️","😈", "💀","🕸️","🧙","🙀","🦁", "😱","☠️","🍭"]
+    private static let emojis = ["👻","🎃","🕷️","😈", "💀","🕸️","🧙","🙀","👹", "😱","☠️","🍭"]
     private static func createMemoryGame() -> MemoryGame<String> {
         return MemoryGame(numberOfPairsOrCards: 16) { index in
             if emojis.indices.contains(index){
@@ -31,6 +31,6 @@ class EmojiMemoryGame: ObservableObject{
     }
     
     func choose(_ card: MemoryGame<String>.Card){
-        model.choose(card: card)
+        model.choose(card)
     }
 }
